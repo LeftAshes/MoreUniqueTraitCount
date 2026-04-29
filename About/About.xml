@@ -2,7 +2,7 @@
 <ModMetaData>
 	<name>More Unique Trait Count</name>
 	<author>DoTan</author>
-	<description>Increase Unique weapon trait max count 3 -> 5</description>
+	<description>Increase Unique Weapon Trait Max Count 3 -> 5</description>
 	<packageId>DoTan.MoreUniqueTraitCount</packageId>
 
 	<supportedVersions>
@@ -11,17 +11,12 @@
 
 	<modDependencies>
 		<li>
-			<packageId>brrainz.harmony</packageId>
-			<displayName>Harmony</displayName>
-		</li>
-		<li>
 			<packageId>ludeon.rimworld.odyssey</packageId>
 			<displayName>Odyssey</displayName>
 		</li>
 	</modDependencies>
 
 	<loadAfter>
-		<li>brrainz.harmony</li>
 		<li>ludeon.rimworld.odyssey</li>
 	</loadAfter>
 </ModMetaData>

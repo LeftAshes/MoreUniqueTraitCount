@@ -1,15 +1,17 @@
-﻿using HarmonyLib;
-using RimWorld;
+﻿using RimWorld;
+using System.Reflection;
 using Verse;
 
 namespace MoreUniqueTraitCount
 {
-    [HarmonyPatch(typeof(CompUniqueWeapon))]
-    public static class ChangeUniqueTraitsCountMax
+    [StaticConstructorOnStartup]
+    public static class ChangeTraitRange
     {
-        static void Postfix()
+        static ChangeTraitRange()
         {
-            AccessTools.Field(typeof(CompUniqueWeapon), "NumTraitsRange").SetValue(null, new IntRange(1, 5));
+            var field = typeof(CompUniqueWeapon).GetField("NumTraitsRange", BindingFlags.Static | BindingFlags.NonPublic);
+
+            field.SetValue(null, new IntRange(1, 5));
         }
     }
 }
