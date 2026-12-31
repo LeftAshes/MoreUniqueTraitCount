@@ -1,0 +1,7 @@
+<LanguageData>
+  <DoTan_MUT_Min>최소 특성 수: {0}개</DoTan_MUT_Min>
+  <DoTan_MUT_Count>최대 특성 수: {0}개</DoTan_MUT_Count>
+  <DoTan_MUT_Reset>기본값으로 초기화 (1~{0}개)</DoTan_MUT_Reset>
+  <DoTan_MUT_Range>생성 범위: {0}~{1}개</DoTan_MUT_Range>
+  <DoTan_MUT_Help>새 유니크 무기에만 적용됩니다. 바닐라 범위는 1~3개입니다. 최소와 최대를 같게 하면 개수가 고정됩니다. 호환되는 특성이 부족하면 더 적게 부여될 수 있습니다.</DoTan_MUT_Help>
+</LanguageData>

@@ -1,0 +1,7 @@
+<LanguageData>
+  <DoTan_MUT_Min>Minimum trait count: {0}</DoTan_MUT_Min>
+  <DoTan_MUT_Count>Maximum trait count: {0}</DoTan_MUT_Count>
+  <DoTan_MUT_Reset>Reset to default (1–{0})</DoTan_MUT_Reset>
+  <DoTan_MUT_Range>Generation range: {0}–{1}</DoTan_MUT_Range>
+  <DoTan_MUT_Help>Only new unique weapons are affected. Vanilla rolls 1–3 traits. Matching limits request a fixed count. Fewer traits may appear if there are too few compatible options.</DoTan_MUT_Help>
+</LanguageData>
