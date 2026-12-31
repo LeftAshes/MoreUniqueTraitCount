@@ -1,0 +1,15 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+packages/
+
+# IDE files
+.vs/
+.vscode/
+*.user
+*.suo
+
+# Logs and temporary files
+*.log
+*.tmp
+*.cache
